@@ -53,7 +53,7 @@ table{font-size:12px}th{font-size:11px;padding:13px 14px}td{padding:12px 14px}
 #adminTools{display:none;gap:9px;align-items:center;flex-wrap:wrap}
 #adminTools.active{display:inline-flex}
 #uploadLabel{display:none}
-.admin-note{font-size:11px;color:#718096}
+.admin-note{font-size:11px;color:#718096}.coverage-note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:9px;padding:11px 14px;color:#5d6b7f;font-size:12px;margin:0 0 16px;line-height:1.5}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top h1{font-size:26px}}
 @media(max-width:520px){.top{padding:20px 16px}.mark{width:46px;height:46px}.top h1{font-size:23px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.kpi{padding:14px 12px;min-height:112px}.kvalue{font-size:21px}.klabel{font-size:10px}.kfoot{font-size:9px}.btn{font-size:11px;padding:10px 12px}}
 @media print{#syncStatus,#adminLogin,#adminTools{display:none!important}}
@@ -74,7 +74,7 @@ table{font-size:12px}th{font-size:11px;padding:13px 14px}td{padding:12px 14px}
 <span id="syncStatus" class="pending">Connecting to shared dashboard…</span>
 <span class="hint">Public view · Weekly shared data</span>
 </div>
-<div class="notice" id="notice"></div>
+<div class="notice" id="notice"></div><div class="coverage-note"><b>Data coverage:</b> 10 source worksheets are included. Cycle Count is not available as a dedicated worksheet in the source workbook, so no Cycle Count figures are displayed.</div>
 <div class="section-head"><div><h2>Executive Overview</h2><p>Key figures are recalculated from the uploaded workbook.</p></div></div>
 <div class="grid" id="kpis"></div>
 <div class="panels">
